@@ -1,0 +1,71 @@
+body {
+    background-color: #D7F9FA;
+    font-weight: bold;
+    position: absolute;
+}
+p {
+  width: auto;
+  height: auto;
+  background-color: #B0D4B8;
+  color: #5D7B6F;
+  display: flex;
+  align-items: center;
+  position: absolute;
+  padding: 6px;
+  border-radius: 10px;
+  border: 1px solid #5D7B6F;
+  white-space: nowrap;
+}
+.ra {
+  width: auto;
+  height: auto;
+  background-color: #B0D4B8;
+  color: #5D7B6F;
+  display: flex;
+  align-items: center;
+  position: absolute;
+  padding: 6px;
+  border-radius: 10px;
+  border: 1px solid #5D7B6F;
+  white-space: nowrap;
+}
+input {
+  width: 21em;
+  height: 20px;
+  background-color: #B0D4B8;
+  color: #5D7B6F;
+  display: flex;
+  align-items: center;
+  position: absolute;
+  font-weight: bold;
+  padding: 6px;
+  border-radius: 10px;
+  border: 1px solid #5D7B6F;
+}
+button {
+  position: absolute;
+  top: 125px;
+  left: 253px;
+  width: 55px;
+  height: 28px;
+  background-color: #B0D4B8;
+  color: #5D7B6F;
+  font-weight: bold;
+  border-radius: 10px;
+  border: 1px solid #5D7B6F;
+}
+.centered {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 40px;
+  }
+  input[type="radio"] {
+  color: green;
+  width: 14px;
+  height: 14px;
+}
+a{
+  position: absolute;
+}
